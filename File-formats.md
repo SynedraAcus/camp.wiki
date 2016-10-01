@@ -8,7 +8,7 @@ There may be more than one map in the file; if so, they should be separated by e
 ***
 `/height 15`  
 `/width 20`  
-`/map_id rooms`
+`/map_id rooms`  
 `####################`  
 `#..................#`  
 `#..................#`  
@@ -29,9 +29,9 @@ There may be more than one map in the file; if so, they should be separated by e
 ***
 
 ## Tag list
-/width (int) Width of the map
-/height (int) Height of the map
-/map_id (str) Unique ID of the map.
+`/width` (int) Width of the map  
+`/height` (int) Height of the map  
+`/map_id` (str) Unique ID of the map  
 
 ## Map items
 Available map symbols and their meanings:  
