@@ -29,9 +29,14 @@ There may be more than one map in the file; if so, they should be separated by e
 ***
 
 ## Tag list
-`/width` (int) Width of the map  
-`/height` (int) Height of the map  
-`/map_id` (str) Unique ID of the map  
+`/width` (int) Width of the map.  
+`/height` (int) Height of the map.  
+`/map_id` (str) Unique ID of the map.  
+`/aesthetic` (str) Which tileset to use. Currently unsupported.  
+`/neighbour_8` (str) The map where player will move if he enters northern map border. Map with this ID must exist in the file.  
+`/neighbour_2` (str) The same, southwards.  
+`/neighbour_4` (str) The same, westwards.  
+`/neighbour_6` (str) The same, eastwards.  
 
 ## Map items
 Available map symbols and their meanings:  
@@ -42,8 +47,8 @@ Available map symbols and their meanings:
 `f` Headless fighter  
 `_` Hole  
 `@` PC starting location. There should be exactly one such symbol on the map  
-`z` basic thug  
-`R` rocket (item)  
-`L` landmine (item)  
-`B` bottle (item)  
-`F` spawning flag (item)  
+`z` Basic thug  
+`R` Rocket (item)  
+`L` Landmine (item)  
+`B` Bottle (item)  
+`F` Spawning flag (item)  
