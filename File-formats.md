@@ -33,10 +33,10 @@ There may be more than one map in the file; if so, they should be separated by e
 `/height` (int) Height of the map.  
 `/map_id` (str) Unique ID of the map.  
 `/aesthetic` (str) Which tileset to use. Currently unsupported.  
-`/neighbour_8` (str) The map where player will move if he enters northern map border. Map with this ID must exist in the file.  
-`/neighbour_2` (str) The same, southwards.  
-`/neighbour_4` (str) The same, westwards.  
-`/neighbour_6` (str) The same, eastwards.  
+`/neighbour_north` (str) The map where player will move if he enters northern map border. Map with this ID must exist in the file.  
+`/neighbour_south` (str) The same, southwards.  
+`/neighbour_west` (str) The same, westwards.  
+`/neighbour_east` (str) The same, eastwards.  
 
 ## Map items
 Available map symbols and their meanings:  
