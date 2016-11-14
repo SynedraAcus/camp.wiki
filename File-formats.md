@@ -41,12 +41,13 @@ There may be more than one map in the file; if so, they should be separated by e
 ## Map items
 Available map symbols and their meanings:  
 `.` Empty tile  
+`~` Water tile  
 `#` Impassable construction  
 `S` Spawner  
 `^` Landmine (construction)  
 `f` Headless fighter  
 `_` Hole  
-`@` PC starting location. There should be exactly one such symbol on the map  
+`@` PC starting location. There should be exactly one such symbol on the map and it is ignored if PC enters the map from map border. 
 `z` Basic thug  
 `R` Rocket (item)  
 `L` Landmine (item)  
