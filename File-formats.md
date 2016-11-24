@@ -46,9 +46,11 @@ Available map symbols and their meanings:
 `S` Spawner  
 `^` Landmine (construction)  
 `f` Headless fighter  
+`r` Headless ranger
 `_` Hole  
-`@` PC starting location. There should be exactly one such symbol on the map and it is ignored if PC enters the map from map border. 
+`@` PC starting location. There should be exactly one such symbol on the map and it is ignored if PC enters the map from map border.  
 `z` Basic thug  
+`g` Gunner  
 `R` Rocket (item)  
 `L` Landmine (item)  
 `B` Bottle (item)  
