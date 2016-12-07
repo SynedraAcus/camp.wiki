@@ -37,6 +37,7 @@ There may be more than one map in the file; if so, they should be separated by e
 `/neighbour_south` (str) The same, southwards.  
 `/neighbour_west` (str) The same, westwards.  
 `/neighbour_east` (str) The same, eastwards.  
+`/on_entrance` (str) The message displayed upon entering this map.  
 
 ## Map items
 Available map symbols and their meanings:  
