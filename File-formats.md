@@ -45,6 +45,7 @@ Available map symbols and their meanings:
 `~` Water tile  
 `#` Impassable construction  
 `S` Spawner  
+`G` Gunner upgrade workshop  
 `^` Landmine (construction)  
 `f` Headless fighter  
 `r` Headless ranger  
