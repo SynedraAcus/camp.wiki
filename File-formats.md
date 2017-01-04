@@ -46,12 +46,13 @@ Available map symbols and their meanings:
 `#` Impassable construction  
 `S` Spawner  
 `G` Gunner upgrade workshop  
+`T` Thug upgrade workshop  
 `^` Landmine (construction)  
 `f` Headless fighter  
 `r` Headless ranger  
 `_` Hole  
 `@` PC starting location. There should be exactly one such symbol on the map and it is ignored if PC enters the map from map border.  
-`z` Basic thug  
+`t` Thug  
 `g` Gunner  
 `R` Rocket (item)  
 `L` Landmine (item)  
